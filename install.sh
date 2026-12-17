@@ -41,7 +41,7 @@ airx_folder_in() {
 # `install_channel::RELEASE_HOST` / `RELEASE_REPO` in the Rust source and the
 # `releaseHost` / `releaseRepo` variables in azure-pipelines.yml.
 RELEASE_HOST="${AIRCODE_RELEASE_HOST:-https://github.com}"
-REPO="${AIRCODE_RELEASE_REPO:-airxlite/releases}"
+REPO="${AIRCODE_RELEASE_REPO:-AirXLite/releases}"
 RELEASE_METADATA_BASE="${AIRCODE_RELEASE_METADATA_BASE:-}"
 # Optional source-build fallback for internal/dev environments. Public install
 # paths use prebuilt release assets and do not embed a private source URL.

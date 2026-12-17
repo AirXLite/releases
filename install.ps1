@@ -6,10 +6,10 @@
     (%LOCALAPPDATA%\aircode\bin where an install from before the rename has that folder).
 
     One-liner install:
-      irm https://raw.githubusercontent.com/airxlite/releases/main/install.ps1 | iex
+      irm https://raw.githubusercontent.com/AirXLite/releases/main/install.ps1 | iex
 
     Or download and run (allows parameters):
-      & ([scriptblock]::Create((irm https://raw.githubusercontent.com/airxlite/releases/main/install.ps1)))
+      & ([scriptblock]::Create((irm https://raw.githubusercontent.com/AirXLite/releases/main/install.ps1)))
 .PARAMETER InstallDir
     Override the installation directory (default: $env:LOCALAPPDATA\airx\bin)
 .PARAMETER Version
@@ -60,7 +60,7 @@ foreach ($airxSetting in @("HOME", "RELEASE_METADATA_BASE", "RELEASE_REPO", "SOU
     }
 }
 
-$Repo = if ($env:AIRCODE_RELEASE_REPO) { $env:AIRCODE_RELEASE_REPO } else { "airxlite/releases" }
+$Repo = if ($env:AIRCODE_RELEASE_REPO) { $env:AIRCODE_RELEASE_REPO } else { "AirXLite/releases" }
 $ReleaseMetadataBase = if ($env:AIRCODE_RELEASE_METADATA_BASE) {
     $env:AIRCODE_RELEASE_METADATA_BASE.TrimEnd('/')
 } else {

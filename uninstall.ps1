@@ -8,7 +8,7 @@
     By default user data under %USERPROFILE%\.airx (or .aircode) is kept.
 
     One-liner uninstall:
-      irm https://raw.githubusercontent.com/airxlite/releases/main/uninstall.ps1 | iex
+      irm https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.ps1 | iex
 .PARAMETER InstallDir
     Override the launcher directory (default: $env:LOCALAPPDATA\airx\bin)
 .PARAMETER Purge
@@ -443,7 +443,7 @@ if ($pathUpdate.Changed) {
 }
 
 Write-Info "AirX uninstalled."
-Write-Info "Reinstall with: irm https://raw.githubusercontent.com/airxlite/releases/main/install.ps1 | iex"
+Write-Info "Reinstall with: irm https://raw.githubusercontent.com/AirXLite/releases/main/install.ps1 | iex"
 
 
     return 0

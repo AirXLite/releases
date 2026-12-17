@@ -13,7 +13,7 @@
 #   --yes       Skip the confirmation prompt.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/airxlite/releases/main/uninstall.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.sh | bash
 #   bash scripts/uninstall.sh --purge
 set -euo pipefail
 
@@ -238,7 +238,7 @@ esac
 
 info "AirX uninstalled."
 if [ "$PURGE" = false ]; then
-  info "Reinstall with: curl -fsSL https://raw.githubusercontent.com/airxlite/releases/main/install.sh | bash"
+  info "Reinstall with: curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/install.sh | bash"
 else
-  info "All AirX data wiped. Reinstall with: curl -fsSL https://raw.githubusercontent.com/airxlite/releases/main/install.sh | bash"
+  info "All AirX data wiped. Reinstall with: curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/install.sh | bash"
 fi
