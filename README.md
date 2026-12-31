@@ -1,4 +1,4 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/AirXLite/.github/main/profile/assets/airxlite-icon.svg" width="34" alt="" align="texttop"> AirX releases</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/AirXLite/.github/main/profile/assets/airxlite-icon.svg" width="34" alt="" align="texttop"> AirX - AI Coding Agent</h1>
 
 <p align="center">
   <a href="https://airxlite.ai"><img alt="AirXlite on Website" src="https://raw.githubusercontent.com/AirXLite/.github/main/profile/assets/website.svg"></a>
