@@ -83,18 +83,18 @@ brew upgrade airx                # Homebrew
 airx doctor
 ~~~
 
-**Uninstall.** By default your settings, sign-in and sessions are kept, so a reinstall picks up where you left off.
+**Uninstall.** By default your settings, sign-in and sessions are kept, so a reinstall picks up where you left off. `--yes` confirms the removal.
 
 macOS and Linux:
 
 ~~~sh
-curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.sh | bash -s -- --yes
 ~~~
 
-To also delete settings, sign-in, sessions and logs, add `--purge`. To see what would be removed first, add `--dry-run`.
+To also delete settings, sign-in, sessions and logs, add `--purge`. To see what would be removed first, use `--dry-run` instead of `--yes`.
 
 ~~~sh
-curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.sh | bash -s -- --purge
+curl -fsSL https://raw.githubusercontent.com/AirXLite/releases/main/uninstall.sh | bash -s -- --yes --purge
 ~~~
 
 Windows (PowerShell):
